@@ -27,7 +27,6 @@ Supabase Authの`auth.users`を拡張するアプリ用プロフィール。
 | カラム | 型 | 説明 |
 |---|---|---|
 | id | uuid PK | `auth.users.id` を参照 |
-| default_servings | int, default 2 | 一覧・詳細のデフォルト表示人数 |
 | created_at | timestamptz | |
 
 ### invite_codes
